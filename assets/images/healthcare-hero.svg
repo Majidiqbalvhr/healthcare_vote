@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" style="background-color: #83C5BE">
+  <!-- Background Elements -->
+  <circle cx="150" cy="200" r="100" fill="#006D77" opacity="0.1"/>
+  <circle cx="650" cy="200" r="100" fill="#006D77" opacity="0.1"/>
+  
+  <!-- Medical Cross -->
+  <rect x="370" y="120" width="60" height="160" rx="10" fill="#006D77"/>
+  <rect x="320" y="170" width="160" height="60" rx="10" fill="#006D77"/>
+  
+  <!-- Heart Rate Line -->
+  <path d="M100,200 L150,200 L175,150 L200,250 L225,150 L250,250 L275,200 L700,200" 
+        stroke="#EE6C4D" 
+        stroke-width="4" 
+        fill="none"/>
+  
+  <!-- Health Icons -->
+  <circle cx="600" cy="150" r="20" fill="#EE6C4D"/>
+  <circle cx="200" cy="150" r="20" fill="#EE6C4D"/>
+  
+  <!-- Decorative Elements -->
+  <rect x="550" y="250" width="40" height="40" rx="5" fill="#006D77" opacity="0.5"/>
+  <rect x="210" y="250" width="40" height="40" rx="5" fill="#006D77" opacity="0.5"/>
+</svg>
